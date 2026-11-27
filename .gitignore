@@ -47,3 +47,14 @@ yarn.lock
 
 # Supabase CLI (cache local)
 supabase/.temp/
+
+# Relatórios e artefatos de testes automatizados
+coverage/
+playwright-report/
+test-results/
+
+# Relatórios acadêmicos locais (não publicar no repositório)
+docs/qualidade-software/
+scripts/capture-qa-evidence.mjs
+scripts/build-qa-report.mjs
+scripts/build-qa-docx.mjs
